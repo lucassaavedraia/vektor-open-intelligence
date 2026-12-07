@@ -1,3 +1,3 @@
 # Roadmap
 
-Feature freeze. Remaining public-release gates: rights and privacy review, full manual accessibility, independent UAT and CI evidence. No public distribution authorization.
+Feature freeze for the Public Preview. Priorities before GA: full manual WCAG review, independent UAT, broader platform coverage and documented support. No universal latency or security guarantee.

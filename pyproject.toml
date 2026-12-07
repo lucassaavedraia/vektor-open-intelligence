@@ -2,8 +2,10 @@
 requires = ["setuptools==82.0.1"]
 build-backend = "setuptools.build_meta"
 [project]
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE", "THIRD_PARTY_NOTICES.md"]
 name = "vektor-security"
-version = "4.0.0rc3"
+version = "4.0.0rc4"
 description = "Self-hosted cyber security observation and geographic intelligence"
 readme = "README.md"
 requires-python = ">=3.11,<3.15"

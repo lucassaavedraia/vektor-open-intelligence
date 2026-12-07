@@ -1,6 +1,6 @@
-# VEKTOR 4.0.0rc3 — private pre-release
+# VEKTOR 4.0.0rc4 — Public Preview candidate
 
-This candidate packages the two accessibility files validated after RC2, with version and documentation updates. Prior evaluation evidence does not automatically certify this new build.
+RC4 adopts Apache-2.0 with license/notice packaging and metadata updates. It preserves RC3 functionality. RC3 remote core and browser CI passed; that does not automatically certify RC4.
 
 ## Historical evaluation evidence
 
@@ -13,6 +13,6 @@ This candidate packages the two accessibility files validated after RC2, with ve
 
 ## Scope and limitations
 
-Linux/WSL2 evaluation, observation-only. No raw records, credentials, private runtime configuration, MMDB files, or historical laboratory reports are distributed. Automated security checks are not a penetration test. Full WCAG conformance, independent UAT, universal platform compatibility, broader privacy and rights clearance, and successful remote CI are not claimed.
+Linux/WSL2 evaluation, observation-only. No raw records, credentials, private runtime configuration, MMDB files, or historical laboratory reports are distributed. Automated security checks are not a penetration test. Full WCAG conformance, independent UAT, universal platform compatibility, and comprehensive privacy/rights clearance are not claimed.
 
-Private evaluation only. No public license grant. Public release remains NO-GO until rights and outstanding release gates are reviewed and explicitly approved.
+Original project code: Apache-2.0. Third-party terms remain separate. Public preview is not a GA release. Final public visibility requires owner review of the repository history, releases, metadata and remaining preview limitations.

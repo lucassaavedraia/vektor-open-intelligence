@@ -13,6 +13,6 @@ while pending:
     for raw in dist.requires or []:
         r=Requirement(raw)
         if not r.marker or r.marker.evaluate({'extra':''}):pending.append(r.name)
-obj={'bomFormat':'CycloneDX','specVersion':'1.5','version':1,'metadata':{'component':{'type':'application','name':'vektor-security','version':'4.0.0rc3'},'properties':[{'name':'vektor:scope','value':'Observed core Linux environment only; optional MCP/GeoIP and build/dev dependencies omitted; not a resolved lock or complete release SBOM'}]},'components':list(sorted(observed.values(),key=lambda x:x['name']))}
+obj={'bomFormat':'CycloneDX','specVersion':'1.5','version':1,'metadata':{'component':{'type':'application','name':'vektor-security','version':'4.0.0rc4'},'properties':[{'name':'vektor:scope','value':'Observed core Linux environment only; optional MCP/GeoIP and build/dev dependencies omitted; not a resolved lock or complete release SBOM'}]},'components':list(sorted(observed.values(),key=lambda x:x['name']))}
 (root/'docs/evidence/sbom-observed-core.cdx.json').write_text(json.dumps(obj,indent=2)+'\n')
 (root/'requirements-core-tested.txt').write_text('# Observed core Linux dependency versions; no hashes; not a universal lock.\n'+'\n'.join(f'{x["name"]}=={x["version"]}' for x in obj['components'])+'\n')

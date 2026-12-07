@@ -2,7 +2,7 @@
 
 **Your infrastructure. Your intelligence. Your control.**
 
-4.0.0rc3 — private pre-release candidate. Not authorized for public redistribution.
+4.0.0rc4 — Public Preview candidate (Apache-2.0).
 
 VEKTOR is a local-first, self-hosted security observability and geographic intelligence dashboard. It ingests configured local sources, normalizes observations, builds an SQLite index, enriches IP addresses using optional local GeoIP databases, and presents operational intelligence through a bilingual 2D/3D command center. It is observation-only: detections are not proof of compromise and VEKTOR does not execute firewall actions.
 
@@ -27,6 +27,6 @@ Copy `examples/config.json` to a private location and configure your own source 
 
 ## Evaluation status and limitations
 
-See [release notes](docs/RELEASE.md), [security policy](SECURITY.md) and [third-party notices](THIRD_PARTY_NOTICES.md). Historical private laboratory evidence is not included. Full manual WCAG review, comprehensive rights clearance, independent UAT and broader platform coverage remain open. Do not interpret a synthetic benchmark as a universal SLA. No public license grant is made.
+See [release notes](docs/RELEASE.md), [security policy](SECURITY.md) and [third-party notices](THIRD_PARTY_NOTICES.md). Historical private laboratory evidence is not included. Full manual WCAG review, independent UAT and broader platform coverage remain open. Do not interpret a synthetic benchmark as a universal SLA. Original project code: [Apache License 2.0](LICENSE). Third-party components retain their own terms.
 
 [Español](README.es.md)

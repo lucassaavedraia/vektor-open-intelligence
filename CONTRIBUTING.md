@@ -1,3 +1,3 @@
-# Contributing (draft)
+# Contributing
 
-Use isolated synthetic fixtures and never commit logs or secrets. Run `pytest`, `node scripts/test_geometry.cjs`, and the browser smoke test where available. Document connector format, semantics and positive/negative tests. Preserve the 2D/3D design. Review privacy and licensing before accepting code. Maintainer identity and contribution licensing are pending owner approval.
+Submit only material you have rights to contribute under Apache-2.0. Preserve third-party notices and identify third-party material. Use synthetic fixtures; run pytest, geometry tests and browser acceptance. Do not include real logs, credentials or private infrastructure information.

@@ -15,3 +15,6 @@ global-exclude *.pyc *.sqlite* *.mmdb *.env *.hash *.token
 include BUILD_INFO.json constraints-linux-py313-tested.txt
 
 include constraints-linux-py313-tested.txt
+
+include LICENSE NOTICE THIRD_PARTY_NOTICES.md
+include examples/connector-sdk/LICENSE examples/connector-sdk/NOTICE

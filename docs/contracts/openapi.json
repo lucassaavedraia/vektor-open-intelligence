@@ -3,7 +3,7 @@
   "info": {
     "title": "VEKTOR Command Center (read-only)",
     "description": "API privada de observabilidad. El índice SQLite es propio; nunca escribe en VEKTOR.",
-    "version": "4.0.0rc3"
+    "version": "4.0.0rc4"
   },
   "paths": {
     "/api/vektor/v1/auth/session": {

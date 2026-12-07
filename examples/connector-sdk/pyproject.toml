@@ -2,6 +2,8 @@
 requires = ["setuptools==82.0.1"]
 build-backend = "setuptools.build_meta"
 [project]
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
 name = "vektor-example-connector"
 version = "1.0.0"
 requires-python = ">=3.11"

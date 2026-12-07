@@ -1,6 +1,8 @@
 {
-  "version": "4.0.0rc3",
-  "baseline": "4.0.0rc2",
-  "distribution": "private evaluation only",
-  "public_release": "NO-GO"
+  "version": "4.0.0rc4",
+  "baseline": "4.0.0rc3",
+  "license": "Apache-2.0",
+  "distribution": "Public Preview candidate",
+  "public_visibility": "pending owner review",
+  "full_wcag": "not certified"
 }

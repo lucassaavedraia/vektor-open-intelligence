@@ -1,4 +1,4 @@
-# VEKTOR 4.0.0rc4 — Public Preview candidate
+# VEKTOR 4.0.0rc4 — Public Preview
 
 RC4 adopts Apache-2.0 with license/notice packaging and metadata updates. It preserves RC3 functionality. RC3 remote core and browser CI passed; that does not automatically certify RC4.
 
@@ -15,4 +15,4 @@ RC4 adopts Apache-2.0 with license/notice packaging and metadata updates. It pre
 
 Linux/WSL2 evaluation, observation-only. No raw records, credentials, private runtime configuration, MMDB files, or historical laboratory reports are distributed. Automated security checks are not a penetration test. Full WCAG conformance, independent UAT, universal platform compatibility, and comprehensive privacy/rights clearance are not claimed.
 
-Original project code: Apache-2.0. Third-party terms remain separate. Public preview is not a GA release. Final public visibility requires owner review of the repository history, releases, metadata and remaining preview limitations.
+Original project code: Apache-2.0. Third-party terms remain separate. Public preview is not a GA release. The owner published RC4 as a public pre-release. Historical limitations remain applicable.

@@ -1,0 +1,5 @@
+# Connector SDK v1 (experimental)
+
+A trusted local Python package may declare a callable entry point under `vektor.connectors.v1`. The callable receives one bounded raw byte line and returns a dict compatible with `CanonicalEvent` / `docs/contracts/event.schema.json`. Invalid rows should raise ValueError. The core validates the result, sanitizes the path, and assigns source/target metadata; the core manages persistence and checkpoints. External parsers cannot declare a firewall action through this contract. This is not isolation: the installed Python code executes with the server's OS permissions. Never install an untrusted extension.
+
+Install the included independent example package in the same venv using `python -m pip install ./examples/connector-sdk`. Configure a source with `"type":"plugin:example"` and point it at a CSV file with lines `id,timestamp,source_ip`. Use RFC3339 timestamps and documentation addresses for tests. Only explicitly configured entry points are loaded; unknown or ambiguous names are rejected. API stability and third-party compatibility are experimental until stable release.

@@ -1,0 +1,64 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "default": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "event_id": {
+      "maxLength": 128,
+      "minLength": 1,
+      "title": "Event Id",
+      "type": "string"
+    },
+    "processed_at": {
+      "title": "Processed At",
+      "type": "string"
+    },
+    "observed_at": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Observed At"
+    },
+    "source_ip": {
+      "title": "Source Ip",
+      "type": "string"
+    },
+    "categories": {
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 7,
+      "title": "Categories",
+      "type": "array"
+    },
+    "finding_count": {
+      "default": 0,
+      "maximum": 10000000,
+      "minimum": 0,
+      "title": "Finding Count",
+      "type": "integer"
+    },
+    "sanitized_path": {
+      "default": "",
+      "maxLength": 4096,
+      "title": "Sanitized Path",
+      "type": "string"
+    }
+  },
+  "required": [
+    "event_id",
+    "processed_at",
+    "source_ip"
+  ],
+  "title": "CanonicalEvent",
+  "type": "object"
+}

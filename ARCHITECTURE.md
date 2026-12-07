@@ -1,0 +1,3 @@
+# Architecture
+
+Single-process FastAPI service, one collector, SQLite WAL, per-source checkpoints and existing durable sequence. Python connector normalization is explicit, not a remote execution feature. Local GeoIP uses optional MMDB readers and a versioned IP cache. The browser uses the original Canvas tactical map, native WebGL globe and CPU fallback. MCP is an optional subprocess client of the authenticated API, with no direct storage access. Details: docs/connectors.md, docs/integrations.md, docs/security/THREAT_MODEL.md. Multiple configured destinations are filtered individually for map arcs, not fully cross-filtered across inherited panels.

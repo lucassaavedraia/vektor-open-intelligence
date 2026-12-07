@@ -1,0 +1,17 @@
+include README.md README.es.md SECURITY.md CONTRIBUTING.md CHANGELOG.md ROADMAP.md ARCHITECTURE.md THIRD_PARTY_NOTICES.md AGENTS.md requirements-core-tested.txt GOVERNANCE.md CODE_OF_CONDUCT.md
+recursive-include src/vektor_dashboard/web *
+recursive-include docs *.md *.json *.txt *.png
+recursive-include skills *.md
+recursive-include integrations *.md
+recursive-include examples *.json *.log
+recursive-include examples/connector-sdk *.py *.toml *.md
+recursive-include deploy *.md *.service
+recursive-include scripts *.py *.cjs
+recursive-include scripts *.sh
+recursive-include tests *.py
+recursive-include .github *.yml
+global-exclude *.pyc *.sqlite* *.mmdb *.env *.hash *.token
+
+include BUILD_INFO.json constraints-linux-py313-tested.txt
+
+include constraints-linux-py313-tested.txt

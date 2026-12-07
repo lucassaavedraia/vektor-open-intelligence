@@ -1,0 +1,3 @@
+# Third-party components (preliminary inventory)
+
+Natural Earth cartography (1:110m; derived world.geojson and earth texture). Natural Earth public-domain terms: https://www.naturalearthdata.com/about/terms-of-use/. Boundaries are cartographic, not legal determinations. MaxMind databases are not distributed; when installed locally, display attribution and follow https://dev.maxmind.com/geoip/geolite2-free-geolocation-data/ and the applicable license. Runtime Python dependencies are declared in pyproject.toml. Full transitive license inventory and ownership clearance are pending. Apache-2.0 is proposed for original code, not yet authorized; no license grant is made by this evaluation package.

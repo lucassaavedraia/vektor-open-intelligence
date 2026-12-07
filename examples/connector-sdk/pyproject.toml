@@ -1,0 +1,11 @@
+[build-system]
+requires = ["setuptools==82.0.1"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "vektor-example-connector"
+version = "1.0.0"
+requires-python = ">=3.11"
+[project.entry-points."vektor.connectors.v1"]
+example = "vektor_example:parse"
+[tool.setuptools]
+py-modules = ["vektor_example"]

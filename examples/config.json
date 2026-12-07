@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "mode": "live",
+  "port": 8894,
+  "sources": [{"id":"local-web","type":"apache","path":"access.log","target_id":"web-server"}],
+  "targets": [{"id":"web-server","label":"Example monitored server","latitude":null,"longitude":null}],
+  "geoip": {}
+}
